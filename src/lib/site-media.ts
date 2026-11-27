@@ -1,4 +1,4 @@
-const publicMediaBase = "https://pjcuqbouvoalmynubvoa.supabase.co/storage/v1/object/public/london-group-media";
+const publicMediaBase = `${import.meta.env["VITE_SUPABASE_URL"].replace(/\/+$/, "")}/storage/v1/object/public/london-group-media`;
 
 export const siteMedia = {
   constructionSite: `${publicMediaBase}/construction-site.jpg`,

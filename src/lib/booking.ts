@@ -7,7 +7,7 @@ const serviceOptions = [
   "Plans & technical drawings",
   "Storm-water services",
   "General project enquiry",
-] as const;
+] satisfies [string, ...string[]];
 
 export const bookingServices = serviceOptions;
 
@@ -30,7 +30,7 @@ export const bookingRequestSchema = z.object({
       const digits = value.replace(/\D/g, "").length;
       return digits >= 7 && digits <= 15;
     }, "Enter a phone number with 7 to 15 digits."),
-  service: z.enum(serviceOptions, { error: "Choose a service." }),
+  service: z.enum(serviceOptions, { message: "Choose a service." }),
   preferredDate: z
     .string()
     .regex(/^\d{4}-\d{2}-\d{2}$/, "Choose a valid date.")

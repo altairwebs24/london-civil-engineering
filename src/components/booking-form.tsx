@@ -31,7 +31,7 @@ export function BookingForm() {
     register,
   } = useForm<BookingRequest>({
     resolver: zodResolver(bookingRequestSchema),
-    defaultValues: { name: "", phone: "", service: undefined, preferredDate: "", details: "" },
+    defaultValues: { name: "", phone: "", preferredDate: "", details: "" },
   });
 
   const submitBooking = (values: BookingRequest) => {

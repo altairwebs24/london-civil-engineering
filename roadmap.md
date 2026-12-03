@@ -1,5 +1,6 @@
 - [x] Apply the reference-inspired bold typography and white, black, and orange theme.
 - [x] Create a public media bucket, upload all site photos and video, and update their references.
 - [x] Shift the orange accent toward yellow and add a validated WhatsApp booking request form.
+- [x] Change the booking form into a guided, one-question-at-a-time quote flow.
 - [x] Verify all five page routes, mobile navigation, booking flow, route tests, and preview build.
 - [ ] Recheck public media loading after Lovable Cloud resumes; the backend was paused during verification.

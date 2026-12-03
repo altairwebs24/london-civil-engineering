@@ -37,8 +37,8 @@ function ContactPage() {
         <section className="booking-section page-width" aria-labelledby="booking-heading">
           <div className="booking-heading">
             <span className="eyebrow"><span className="eyebrow-mark" />PROJECT ENQUIRY</span>
-            <h2 id="booking-heading">Request a consultation.</h2>
-            <p>Share a few details and we’ll prepare your message in WhatsApp.</p>
+            <h2 id="booking-heading">Get a project quote.</h2>
+            <p>Answer a few quick questions and your quote request will open in WhatsApp.</p>
           </div>
           <BookingForm />
         </section>
